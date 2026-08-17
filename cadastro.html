@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Colaborador - Lojas Brincos & Cia</title>
+    <!-- Importação do framework W3.CSS para estilização rápida -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body class="w3-light-grey">
+
+    <div class="w3-container w3-content w3-margin-top" style="max-width: 600px;">
+        <div class="w3-card-4 w3-white w3-padding-large w3-round">
+            
+            <header class="w3-container w3-pink w3-center w3-round">
+                <h2>Lojas Brincos & Companhia</h2>
+                <p>Cadastro de Novos Colaboradores</p>
+            </header>
+
+            <!-- Formulário com envio via método POST para processaCadastro.php -->
+            <form action="processaCadastro.php" method="POST" class="w3-container w3-margin-top">
+                
+                <!-- Atributos "name" contendo números conforme o requisito -->
+                <p>
+                    <label class="w3-text-dark-grey"><b>Nome Completo:</b></label>
+                    <input class="w3-input w3-border w3-round" type="text" name="nome1" required placeholder="Ex: Maria Silva">
+                </p>
+
+                <p>
+                    <label class="w3-text-dark-grey"><b>Idade:</b></label>
+                    <input class="w3-input w3-border w3-round" type="number" name="idade2" min="16" max="99" required placeholder="Ex: 25">
+                </p>
+
+                <p>
+                    <label class="w3-text-dark-grey"><b>Profissão:</b></label>
+                    <input class="w3-input w3-border w3-round" type="text" name="profissao3" required placeholder="Ex: Vendedora">
+                </p>
+
+                <p>
+                    <label class="w3-text-dark-grey"><b>Salário Pretendido (R$):</b></label>
+                    <input class="w3-input w3-border w3-round" type="number" step="0.01" name="salario4" required placeholder="Ex: 2500.00">
+                </p>
+
+                <p>
+                    <label class="w3-text-dark-grey"><b>Experiência Anterior:</b></label>
+                    <textarea class="w3-input w3-border w3-round" name="experiencia5" rows="4" required placeholder="Descreva brevemente suas experiências anteriores..."></textarea>
+                </p>
+
+                <p class="w3-center">
+                    <button type="submit" class="w3-button w3-pink w3-round-large w3-padding-large w3-hover-deep-pink">
+                        Enviar Cadastro
+                    </button>
+                </p>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
